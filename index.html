@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Nothing may be sent anywhere: connect-src and form-action are 'none'. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Spending">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#FAF5F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C191B" media="(prefers-color-scheme: dark)">
+<title>Spending</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+<symbol id="cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h10l2-8H6.3"/><circle cx="9" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M6 8h12l-1.4 12H7.4zM5 8h14M12 8l1.5-5H16"/></symbol>
+<symbol id="fork" viewBox="0 0 24 24"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21V3c-2.5 1.5-3.5 5-3.5 9H17"/></symbol>
+<symbol id="pump" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M7 7h4v3H7zM14 12h2a1.5 1.5 0 0 1 1.5 1.5V17a1.5 1.5 0 0 0 3 0V9l-3-3"/></symbol>
+<symbol id="car" viewBox="0 0 24 24"><path d="M3 17v-4l2-1 2-5h10l2 5 2 1v4zM5 12h14"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></symbol>
+<symbol id="road" viewBox="0 0 24 24"><path d="M8 4 4 20M16 4l4 16M12 5v2.5M12 11v2.5M12 17v2.5"/></symbol>
+<symbol id="park" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M10 17V8h3a2.5 2.5 0 0 1 0 5h-3"/></symbol>
+<symbol id="drop" viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11zM9 14.5a3 3 0 0 0 3 3"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4zM9 8V7a3 3 0 0 1 6 0v1"/></symbol>
+<symbol id="gift" viewBox="0 0 24 24"><path d="M4 9h16v4H4zM5.5 13v7h13v-7M12 9v11M12 9C8 9 7 4 9.5 4S12 9 12 9s0-5 2.5-5S16 9 12 9"/></symbol>
+<symbol id="cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1 0-8 5.5 5.5 0 0 1 10.5 1.5A3.3 3.3 0 0 1 17 18z"/></symbol>
+<symbol id="game" viewBox="0 0 24 24"><path d="M8 7h8a5 5 0 0 1 5 5l.5 4a2.5 2.5 0 0 1-4.5 1.5L15.5 15h-7L7 17.5A2.5 2.5 0 0 1 2.5 16L3 12a5 5 0 0 1 5-5zM8 9.5v3M6.5 11h3M15.5 11h.01"/></symbol>
+<symbol id="film" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4M8 12h8"/></symbol>
+<symbol id="golf" viewBox="0 0 24 24"><path d="M10 19V3l8 4-8 4M5 19c0-1.5 3-2.5 7-2.5s7 1 7 2.5-3 2.5-7 2.5-7-1-7-2.5"/></symbol>
+<symbol id="tag" viewBox="0 0 24 24"><path d="M4 4h8l8.5 8.5-8 8L4 12zM8 8h.01"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="mac" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 19h19"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+<symbol id="del" viewBox="0 0 24 24"><path d="M9 5h11v14H9l-6-7zM12 9.5l5 5M17 9.5l-5 5"/></symbol>
+<symbol id="bin" viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></symbol>
+</svg>
+<main id="app"></main>
+<dialog id="ask" aria-labelledby="ask-title"></dialog>
+<noscript>This app needs JavaScript turned on.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
